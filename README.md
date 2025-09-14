@@ -51,7 +51,6 @@
 
 </div>
 
-> *Dica:* esse card considera repositórios públicos.
 
 
 ## 🎯 Foco atual
