@@ -3,7 +3,7 @@
 
 # Olá, eu sou Matheus Dallacort Tavares • Hi there, I'm Matheus Dallacort Tavares 👋
 
-**Software Engineer · Tech Content · Java/Spring · React**  
+**Full Stack Developer · Java/Spring · React**  
 <sub>Construindo APIs escaláveis, integrações limpas e UIs eficientes.</sub>
 
 <br/>
@@ -21,8 +21,6 @@
   <img src="https://img.shields.io/badge/Email-DB4437?logo=gmail&logoColor=white" />
 </a>
 
-<!-- Views -->
-<img src="https://komarev.com/ghpvc/?username=Dallacort&style=flat&color=brightgreen" alt="profile views"/>
 
 </div>
 
