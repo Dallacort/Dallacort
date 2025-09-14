@@ -55,31 +55,6 @@
 
 > *Dica:* esse card considera repositórios públicos.
 
----
-
-## ⭐ Projetos em destaque
-<div align="center">
-  <!-- Troque os nomes dos repositórios pelos seus -->
-  <a href="https://github.com/<seu-usuario>/SIPROV-web">
-    <img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=<seu-usuario>&repo=SIPROV-web&theme=github_dark&hide_border=true" />
-  </a>
-  <a href="https://github.com/<seu-usuario>/SIPROV-api">
-    <img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=<seu-usuario>&repo=SIPROV-api&theme=github_dark&hide_border=true" />
-  </a>
-</div>
-
----
-
-## ⚡ Energia de Commits & Stats
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=<seu-usuario>&show_icons=true&count_private=true&theme=github_dark&hide_border=true" />
-
-<img height="170" src="https://streak-stats.demolab.com?user=<seu-usuario>&theme=github-dark&hide_border=true" />
-
-</div>
-
----
 
 ## 🎯 Foco atual
 - Escalar APIs com **Spring Boot** (observabilidade, testes e performance).
